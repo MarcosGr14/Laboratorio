@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Salud Vital - Registro</title>
+
+  <style>
+    body {
+      background-image: url("vegetales.png");
+      background-size: cover;
+      font-family: Arial;
+    }
+
+    .contenedor {
+      background-color: white;
+      border: 3px solid orange;
+      width: 70%;
+      margin: auto;
+      padding: 20px;
+    }
+
+    header, nav, footer {
+      text-align: center;
+    }
+
+    input, select, textarea {
+      width: 90%;
+      padding: 5px;
+      margin: 5px 0;
+    }
+  </style>
+
+</head>
+
+<body bgcolor="#f0f8f5">
+
+  <header>
+    <h1>Salud Vital</h1>
+  </header>
+
+  <nav>
+  <a href="HOME.html"><b>Home</b></a> |
+  <a href="BLOG.html"><b>Blog</b></a> |
+  <a href="REGISTRO.html"><b>Registro</b></a> |
+  <a href="CONTACTOS.html"><b>Contactanos</b></a>
+</nav>
+  <br>
+
+  <div class="contenedor">
+
+    <h2 align="center">Formulario de Registro</h2>
+
+    <form>
+
+      <!-- Nombre -->
+      <label>Nombre completo:</label><br>
+      <input type="text" placeholder="Ej: Juan Pérez" required><br>
+
+      <!-- Fecha -->
+      <label>Fecha de nacimiento:</label><br>
+      <input type="date" required><br>
+
+      <!-- Email -->
+      <label>Correo electrónico:</label><br>
+      <input type="email" placeholder="Ej: correo@gmail.com" required><br>
+
+      <!-- Teléfono -->
+      <label>Teléfono:</label><br>
+      <input type="text" pattern="[0-9]{4}-[0-9]{4}" placeholder="1234-5678" required><br>
+
+      <!-- Género -->
+      <label>Género:</label><br>
+      <input type="radio" name="genero"> Masculino
+      <input type="radio" name="genero"> Femenino
+      <input type="radio" name="genero"> Otro
+      <br><br>
+
+      <!-- Dirección -->
+      <label>Dirección:</label><br>
+      <input type="text" placeholder="Ej: Calle 123, Ciudad"><br>
+
+      <!-- Peso -->
+      <label>Peso (kg):</label><br>
+      <input type="number" placeholder="Ej: 70"><br>
+
+      <!-- Altura -->
+      <label>Altura (cm):</label><br>
+      <input type="number" placeholder="Ej: 170"><br>
+
+      <!-- Actividad -->
+      <label>Nivel de actividad física:</label><br>
+      <select>
+        <option>Sedentario</option>
+        <option>Ligero</option>
+        <option>Moderado</option>
+        <option>Intenso</option>
+      </select><br><br>
+
+      <!-- Objetivo -->
+      <label>Objetivo nutricional:</label><br>
+      <input type="checkbox"> Perder peso
+      <input type="checkbox"> Ganar masa muscular
+      <input type="checkbox"> Mejorar la salud
+      <br><br>
+
+      <!-- Alergias -->
+      <label>Alergias o restricciones:</label><br>
+      <textarea placeholder="Ej: Intolerancia a la lactosa"></textarea><br>
+
+      <!-- Agua -->
+      <label>Consumo de agua (litros):</label><br>
+      <input type="range" min="0" max="5" step="0.5" value="2"
+        oninput="agua.value = this.value">
+      <output name="agua">2</output> L<br><br>
+
+      <!-- Imagen -->
+      <label>Subir imagen de alimentos:</label><br>
+      <input type="file" accept="image/*"><br><br>
+
+      <!-- Hora -->
+      <label>Hora de comida principal:</label><br>
+      <input type="time"><br><br>
+
+      <!-- Botón -->
+      <input type="submit" value="Registrar">
+
+    </form>
+
+  </div>
+
+  <br>
+
+  <footer>
+    <p>
+      <a href="#">Preguntas Frecuentes</a> |
+      <a href="#">Privacidad</a> |
+      <a href="#">Términos</a>
+    </p>
+
+    <p>
+      Idioma:
+      <select>
+        <option>Español</option>
+        <option>English</option>
+      </select>
+    </p>
+
+    <p>&copy; 2026 Salud Vital</p>
+  </footer>
+
+</body>
+</html>
